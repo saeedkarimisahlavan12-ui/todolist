@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست کار ها</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>لیست کارهای من</h1>
+            <div>
+                <input
+                   type="text"
+                   id="taskInput"
+                   placeholder="کار جدید را وارد کنید...">
+
+                <button onclick="addTask()">+ افزودن</button>
+            </div>
+        </header>
+
+        <div class="filters">
+            <button onclick="filterTask('all')" class="active">همه</button>
+            <button onclick="filterTask('pending')">در حال انجام</button>
+            <button onclick="filterTask('completed')">انجام شده</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="stats">
+            <span id="tasksCount">باقی مانده 0</span>
+            <button onclick="clearCompleted()">پاک کردن completed</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
